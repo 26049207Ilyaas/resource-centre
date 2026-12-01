@@ -41,7 +41,7 @@ def menu():
         print("5. Show how many items are available")
         print("0. Quit")
         x = int(input("Enter your choice >"))
-        if not 0 <= x <= 5:
+        if not MENU_MIN <= x <= MENU_MAX:
             print("Invalid choice, please enter again.\n")
     return x
 
